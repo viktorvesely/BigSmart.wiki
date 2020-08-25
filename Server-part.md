@@ -14,7 +14,7 @@ I decided to store the 10 most recent models in /data/models folder. This has al
 
 ### Model params
 
-Default training params are already provided there. However, the fasttext model comes with hyper-parameters tunning. More on each individual param and hyper-paramters tunning can be found in the fasttext documentation (here)[https://fasttext.cc/docs/en/supervised-tutorial.html].
+Default training params are already provided there. However, the fasttext model comes with hyper-parameters tunning. More on each individual param and hyper-paramters tunning can be found in the fasttext documentation [here](https://fasttext.cc/docs/en/supervised-tutorial.html).
 
 ## train.py
 
